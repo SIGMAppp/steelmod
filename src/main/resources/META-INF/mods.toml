@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="stealmod"
+version="1.0.0"
+displayName="Steal Mod"
